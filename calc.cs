@@ -6,6 +6,7 @@ class Calculator
     {
         int a = 0;
         int b = 0;
+        string confirm;
 
         try {
         Console.Write("Введи первое чичло: ");
@@ -27,6 +28,12 @@ class Calculator
 
         //сложение
         if (act == "+") {
+            Console.WriteLine("Ты уверен, что хочешь сложить числа? (y/n)");
+            confirm = Console.ReadLine();
+            if (confirm == "n") {
+                return;
+            }
+            else {
             if (a == 0) {
                 Console.WriteLine(b);
             }
@@ -1543,6 +1550,7 @@ class Calculator
             }
             else {
                 Console.WriteLine("Такие числа пока не поддерживаются:(");
+            }
             }
         }
 
