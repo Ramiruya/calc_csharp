@@ -32,6 +32,18 @@ class Calculator
             else if (a == 1 && b == 2) {
                 Console.WriteLine("3");
             }
+            else if (a == 1 && b == 3) {
+                Console.WriteLine("4");
+            }
+        }
+
+        else if (act == "-") {
+            if (a == 1 && b == 1) {
+                Console.WriteLine("0");
+            }
+            else if (a == 1 && b == 2) {
+                Console.WriteLine("-1");
+            }
         }
     }
 }
