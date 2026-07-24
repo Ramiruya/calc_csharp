@@ -45,5 +45,14 @@ class Calculator
                 Console.WriteLine("-1");
             }
         }
+
+        else if (act == "*") {
+            if (a == 1) {
+                Console.WriteLine(b);
+            }
+            if (b == 1) {
+                Console.WriteLine(a);
+            }
+        }
     }
 }
