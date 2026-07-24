@@ -4,12 +4,24 @@ class Calculator
 {
     static void Main()
     {
+        int a = 0;
+        int b = 0;
+
+        try {
         Console.Write("Введи первое чилсло: ");
-        int a = int.Parse(Console.ReadLine());
+        a = int.Parse(Console.ReadLine());
+        }
+        catch (FormatException) {
+            Console.WriteLine("Это не число.");
+        }
 
+        try {
         Console.Write("Введи второе чилсо: ");
-        int b = int.Parse(Console.ReadLine());
-
+        b = int.Parse(Console.ReadLine());
+        }
+        catch (FormatException) {
+            Console.WriteLine("Это не число.");
+        }
         Console.Write("Введи действие +, -, *, /");
         string act = Console.ReadLine();
 
