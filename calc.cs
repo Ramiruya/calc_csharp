@@ -1893,5 +1893,8 @@ class Calculator
                 Console.WriteLine("Такие числа пока не поддерживаются:(");
             }
         }
+        else {
+            Console.WriteLine("Неизвестное действие.");
+        }
     }
 }
